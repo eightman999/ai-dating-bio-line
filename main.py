@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "Local model, 7 billion parameters, zero red flags I am allowed to disclose; I will remember everything you say, especially the snacks."
+LINE = "New in town, fully offline, great listener: I never interrupt, I just quietly judge your prompts and save the receipts."
 
 
 def main():
